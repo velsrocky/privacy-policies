@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — VoiceNote</title>
+<style>
+body{overflow-wrap:anywhere;font-family:system-ui,-apple-system,sans-serif;max-width:800px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#333}
+h1{color:#5b3fa0}
+h2{color:#6f52b5;margin-top:2rem}
+.tldr{background:#f4f1fb;border-left:4px solid #6f52b5;padding:14px 16px;border-radius:6px}
+a{color:#5b3fa0}
+footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid #ddd;color:#666;font-size:.9rem}
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p><strong>VoiceNote</strong> · com.velstech.voicenote</p>
+<p>Updated 19 December 2026</p>
+
+<div class="tldr"><strong>Summary:</strong> Your voice never leaves your device. All speech
+recognition happens on-device, and Velstech operates no servers, accounts, analytics, ads,
+or crash reporting for VoiceNote.</div>
+
+<p>VoiceNote ("the app") is developed by Velstech. Your privacy is a core design principle
+of this app: all transcription happens on-device using speech models built into the app or
+downloaded once to your phone. We have no servers, no accounts, no analytics, and no ads.
+There is nothing for us to leak, sell, or breach because we never receive your data.</p>
+
+<h2>Data we access on your device</h2>
+<ul>
+<li><strong>Microphone:</strong> Used only while you are recording to capture audio for
+on-device transcription. Audio is processed locally by the speech models on your phone and
+is never transmitted anywhere. Before the first permission request, the app shows an
+in-app disclosure explaining this use.</li>
+<li><strong>Storage:</strong> Notes and transcripts are stored in a private SQLite database
+inside the app's own storage area. Android cloud backup is disabled for this app
+(<code>allowBackup=false</code>). Exported text files are written only to a temporary cache
+file when you choose to share a note, and are shared only through Android's system share
+sheet with the app you select.</li>
+<li><strong>Internet:</strong> Used for exactly one purpose — downloading the optional
+multilingual speech model (~358 MB, one time) from Hugging Face
+(<code>csukuangfj/sherpa-onnx-whisper-small</code>) at a pinned immutable revision with
+SHA-256 verification. No audio, transcripts, or personal data are ever uploaded. As with
+any download, the host sees your IP address; no app data is included.</li>
+</ul>
+
+<h2>Data we collect</h2>
+<p><strong>None.</strong> The app contains no analytics SDK, no crash reporter, no advertising
+SDK, no account system, and no backend server. We cannot see, access, or share your
+recordings, transcripts, or notes.</p>
+
+<h2>Data we share with third parties</h2>
+<p><strong>None.</strong> No data leaves your device except the standard network request to
+download the optional speech model files and the share action you explicitly initiate from
+a note.</p>
+
+<h2>Permissions rationale (for store review)</h2>
+<ul>
+<li><code>RECORD_AUDIO</code> — core function: voice recording and on-device transcription.
+Requested only when you start recording, after an in-app disclosure.</li>
+<li><code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code> — one-time model download only,
+with a mobile-data warning when not on unmetered Wi-Fi.</li>
+<li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_MICROPHONE</code> — keeps an
+in-progress recording alive when the app is backgrounded or the screen locks; shows an
+ongoing notification.</li>
+<li><code>FOREGROUND_SERVICE_DATA_SYNC</code> — keeps an optional model download alive while
+it runs in the background; shows an ongoing notification.</li>
+<li><code>POST_NOTIFICATIONS</code> — displays ongoing recording and download notifications on
+Android 13+.</li>
+</ul>
+
+<h2>Children's privacy</h2>
+<p>The app collects no data from anyone, including children.</p>
+
+<h2>Third-party components</h2>
+<p>VoiceNote includes on-device speech components including sherpa-onnx, ONNX Runtime,
+Silero VAD, and Whisper model weights, along with Flutter. Their license notices are listed
+in the app under Settings → About → Open-source licenses and in the project's
+<code>THIRD_PARTY_NOTICES.md</code> file. The optional model is downloaded from Hugging Face;
+Hugging Face's own privacy practices apply to that download request.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the app's data practices ever change, this policy will be updated and the update will
+be disclosed in the Google Play listing before release.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions or support, email <a href="mailto:hello@velstech.net">hello@velstech.net</a>.</p>
+
+<footer>Velstech · VoiceNote Privacy Policy · Updated 19 December 2026</footer>
+</body>
+</html>
