@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VTS Reader — Privacy Policy</title>
+<style>
+  :root { --pine:#9ED2BF; --amber:#F1BD6C; --bg:#0B1311; --card:#141F1C; --text:#F3F0E8; --muted:#A9B7B0; --line:#283932; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:48px 20px 80px; }
+  h1 { font-size:30px; line-height:1.2; margin:0 0 6px; }
+  h1 .brand { color:var(--pine); }
+  .meta { color:var(--muted); font-size:14px; margin-bottom:28px; }
+  h2 { font-size:20px; margin:34px 0 8px; color:var(--pine); }
+  p, li { color:var(--text); }
+  .tldr { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--amber);
+    border-radius:12px; padding:16px 18px; margin:18px 0 8px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 4px; }
+  .chip { background:#1C332C; color:#B7DFD0; border-radius:999px; padding:5px 12px; font-size:13px; font-weight:600; }
+  table { border-collapse:collapse; width:100%; margin:12px 0; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--card); color:var(--pine); }
+  code { background:#1B2925; padding:1px 6px; border-radius:5px; font-size:14px; }
+  ul { padding-left:22px; }
+  a { color:var(--amber); }
+  footer { margin-top:48px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); padding-top:16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1><span class="brand">VTS Reader</span> — Privacy Policy</h1>
+  <div class="meta">Effective date: December 20, 2026 · Application: <code>com.velstechsolutions.vtsreader</code> (Android and iOS)</div>
+
+  <div class="tldr">
+    <strong>TL;DR:</strong> VTS Reader does not collect, transmit, sell, or share personal data.
+    It is an offline, read-only PDF reader with no accounts, ads, analytics, crash-reporting SDKs,
+    tracking, or internet permission on Android. Everything you read and every reading position stays on your device.
+  </div>
+  <div class="chips"><span class="chip">Offline by design</span><span class="chip">No tracking</span><span class="chip">No accounts</span><span class="chip">No ads</span></div>
+
+  <h2>1. Information stored on your device</h2>
+  <p>VTS Reader works entirely on-device. To provide reading functionality, the app stores the following locally inside its private app storage:</p>
+  <table>
+    <tr><th>Stored on the device</th><th>Purpose</th><th>Leaves the device?</th></tr>
+    <tr><td>Copies of institute-provided PDFs (the <code>Provisioned</code> folder)</td><td>Show documents in the Institute library</td><td>No</td></tr>
+    <tr><td>Copies of PDFs you choose through Add PDF (the <code>Imported</code> folder)</td><td>Show and reopen documents in Your PDFs</td><td>No</td></tr>
+    <tr><td>Copies of bundled guide/sample PDFs</td><td>Show included documents</td><td>No</td></tr>
+    <tr><td>First-page preview images for readable PDFs</td><td>Draw library thumbnails quickly</td><td>No</td></tr>
+    <tr><td>Last-read page and total page count per document, plus a timestamp</td><td>Continue reading where you left off</td><td>No</td></tr>
+  </table>
+  <p>The app does not store names, email addresses, phone numbers, contacts, location, advertising identifiers, device identifiers, usage analytics, or crash logs. It does not store appearance or theme preferences, and there is no account to create or sign in to.</p>
+  <p><strong>Password-protected PDFs:</strong> a password you type is used only on your device to unlock that document for the current reading session. It is kept in memory while you read, is never saved by VTS Reader, is never included in backups, and is never transmitted anywhere. If you close the document, you will be asked for the password again.</p>
+  <p><strong>Imported PDFs:</strong> when you choose a PDF with Add PDF, the app copies the selected file into its private library so it can be read offline. The original file on your device is not modified or deleted. You can remove the app's copy at any time with the delete icon on the document's card; this does not delete the original file. Your institute may turn off Add PDF on managed devices.</p>
+
+  <h2>2. No network activity, no third parties</h2>
+  <ul>
+    <li><strong>No internet access:</strong> on Android, the release version of VTS Reader does not request the <code>INTERNET</code> permission. The app contains no networking, browser, WebView, or cloud code. On iOS, the app likewise makes no network connections.</li>
+    <li><strong>No collection or sharing:</strong> we do not collect, transmit, sell, rent, or share personal information with the institute, service providers, advertisers, data brokers, or anyone else.</li>
+    <li><strong>No analytics, ads, or tracking:</strong> VTS Reader has no advertising SDK, analytics SDK, crash-reporting SDK, social media integration, or tracking technologies.</li>
+    <li><strong>Open-source components:</strong> the app is built with open-source software (including Flutter, PDFium/pdfrx, and path_provider). In VTS Reader these components run locally on the device and do not send data anywhere.</li>
+  </ul>
+
+  <h2>3. Permissions</h2>
+  <p>VTS Reader requests no dangerous permissions. On Android it requests no internet, location, camera, microphone, contacts, or broad storage permissions; it uses only app-specific folders and the system document picker when student import is enabled. On iOS it requests no access to photos, contacts, location, camera, microphone, or health data. When student import is enabled, the app uses the system document picker, which gives it access only to the specific PDF you choose.</p>
+
+  <h2>4. Student imports and system document picker</h2>
+  <p>If the institute enables student imports, Add PDF opens your device's system document picker so you can choose a PDF. The app receives access only to the file you select, validates it, and copies it into the app's private library. The app does not browse or retain access to other files. On managed devices, the institute can turn student imports off; when imports are off, no Add PDF controls are shown and the app does not open a document picker.</p>
+
+  <h2>5. Device backups</h2>
+  <ul>
+    <li><strong>Android:</strong> Android cloud backup and device-to-device transfer are disabled for VTS Reader; app data is excluded from backup and transfer rules.</li>
+    <li><strong>iOS:</strong> imported PDFs and the <code>Provisioned</code> folder are marked to be excluded from device backups. The app does not enable file sharing through the Files app or Finder.</li>
+  </ul>
+
+  <h2>6. Managed devices and institutes</h2>
+  <p>If you use VTS Reader on a device managed by an educational institute or another organization, the organization's device management system may install or remove the app, place PDFs into the app's Provisioned folder, turn student imports on or off, hide bundled documents, and set an institute name shown in the library. The app reads only these limited configuration settings from the device management system. VTS Reader itself does not send device information or usage data to the institute or anyone else. Use of a managed device is also governed by the institute's own policies.</p>
+
+  <h2>7. Retention and deletion</h2>
+  <ul>
+    <li><strong>Imported PDFs:</strong> remove any imported PDF inside the app using the delete icon on its card, or clear the app's data / uninstall the app. Removing an imported PDF from the app does not delete the original file from wherever you selected it.</li>
+    <li><strong>Institute PDFs and bundled documents:</strong> these are managed by the institute or included with the app. They can be removed by the institute (Provisioned folder) or by uninstalling the app. They cannot be deleted from inside the app.</li>
+    <li><strong>Reading progress:</strong> stored locally and cleared when you clear the app's storage or uninstall the app.</li>
+    <li><strong>Passwords:</strong> never stored, so there is nothing to delete.</li>
+  </ul>
+  <p>Because VTS Reader does not collect personal data or create accounts, there is no server-side data to request or delete from us.</p>
+
+  <h2>8. Children's privacy</h2>
+  <p>VTS Reader is designed for use in educational settings, including by students. The app does not collect personal information from anyone, including children under 13 (or the applicable age in your jurisdiction). It contains no ads, no social features, no chat, no external links, and no in-app purchases. Institutes and guardians should manage device access and the documents made available on managed devices in accordance with their own policies and applicable law (such as COPPA, FERPA, and similar student-privacy laws).</p>
+
+  <h2>9. Security</h2>
+  <p>VTS Reader uses the operating system's app sandbox and file-based encryption to protect local app data. The app contains no network connections, no browser, no clickable PDF links, no sharing, and no copy/print features. It validates imported files before adding them to the library and disables Android backup and iOS backup for imported PDFs. No method of electronic storage is completely secure. Protect your device with a passcode or biometric lock and follow your institute's device-security rules.</p>
+
+  <h2>10. International users</h2>
+  <p>VTS Reader does not transmit personal data across borders or to any server. Because the app operates entirely on your device, there is no international transfer of personal data by the app.</p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>We may update this privacy policy if VTS Reader's features or legal requirements change. Material changes will update the effective date above and provide any notices required by law or by the app stores. Because the app currently collects no data, any future feature involving data collection or network access would require a policy update and institute review before release.</p>
+
+  <h2>12. Contact</h2>
+  <p>Questions about this policy or VTS Reader's privacy practices can be directed to <a href="mailto:hello@velstech.net">hello@velstech.net</a>.</p>
+
+  <footer>VTS Reader — Focused reading. Nothing else. Operated by VelsTech Solutions.</footer>
+</div>
+</body>
+</html>
