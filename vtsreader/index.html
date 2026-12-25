@@ -31,7 +31,7 @@
 <body>
 <div class="wrap">
   <h1><span class="brand">VTS Reader</span> — Privacy Policy</h1>
-  <div class="meta">Effective date: December 20, 2026 · Application: <code>com.velstechsolutions.vtsreader</code> (Android and iOS)</div>
+  <div class="meta">Effective date: December 26, 2026 · Application: <code>com.velstechsolutions.vtsreader</code> (Android and iOS)</div>
 
   <div class="tldr">
     <strong>TL;DR:</strong> VTS Reader does not collect, transmit, sell, or share personal data.
@@ -45,14 +45,14 @@
   <table>
     <tr><th>Stored on the device</th><th>Purpose</th><th>Leaves the device?</th></tr>
     <tr><td>Copies of institute-provided PDFs (the <code>Provisioned</code> folder)</td><td>Show documents in the Institute library</td><td>No</td></tr>
-    <tr><td>Copies of PDFs you choose through Add PDF (the <code>Imported</code> folder)</td><td>Show and reopen documents in Your PDFs</td><td>No</td></tr>
+    <tr><td>Copies of PDFs you choose through Add PDF or send from another app (the <code>Imported</code> folder)</td><td>Show and reopen documents in Your PDFs</td><td>No</td></tr>
     <tr><td>Copies of bundled guide/sample PDFs</td><td>Show included documents</td><td>No</td></tr>
     <tr><td>First-page preview images for readable PDFs</td><td>Draw library thumbnails quickly</td><td>No</td></tr>
     <tr><td>Last-read page and total page count per document, plus a timestamp</td><td>Continue reading where you left off</td><td>No</td></tr>
   </table>
   <p>The app does not store names, email addresses, phone numbers, contacts, location, advertising identifiers, device identifiers, usage analytics, or crash logs. It does not store appearance or theme preferences, and there is no account to create or sign in to.</p>
   <p><strong>Password-protected PDFs:</strong> a password you type is used only on your device to unlock that document for the current reading session. It is kept in memory while you read, is never saved by VTS Reader, is never included in backups, and is never transmitted anywhere. If you close the document, you will be asked for the password again.</p>
-  <p><strong>Imported PDFs:</strong> when you choose a PDF with Add PDF, the app copies the selected file into its private library so it can be read offline. The original file on your device is not modified or deleted. You can remove the app's copy at any time with the delete icon on the document's card; this does not delete the original file. Your institute may turn off Add PDF on managed devices.</p>
+  <p><strong>Imported PDFs:</strong> when you choose a PDF with Add PDF, the app copies the selected file into its private library so it can be read offline. The original file on your device is not modified or deleted. You can remove the app's copy at any time with the delete icon on the document's card; this does not delete the original file. PDFs you send to VTS Reader from another app on Android are handled the same way. Your institute may turn off student imports on managed devices.</p>
 
   <h2>2. No network activity, no third parties</h2>
   <ul>
@@ -63,10 +63,12 @@
   </ul>
 
   <h2>3. Permissions</h2>
-  <p>VTS Reader requests no dangerous permissions. On Android it requests no internet, location, camera, microphone, contacts, or broad storage permissions; it uses only app-specific folders and the system document picker when student import is enabled. On iOS it requests no access to photos, contacts, location, camera, microphone, or health data. When student import is enabled, the app uses the system document picker, which gives it access only to the specific PDF you choose.</p>
+  <p>VTS Reader requests no dangerous permissions. On Android it requests no internet, location, camera, microphone, contacts, or broad storage permissions; it uses only app-specific folders and, when student import is enabled, the system document picker and any PDF you open or share from another app. On iOS it requests no access to photos, contacts, location, camera, microphone, or health data. When student import is enabled, the app uses the system document picker, which gives it access only to the specific PDF you choose.</p>
 
   <h2>4. Student imports and system document picker</h2>
-  <p>If the institute enables student imports, Add PDF opens your device's system document picker so you can choose a PDF. The app receives access only to the file you select, validates it, and copies it into the app's private library. The app does not browse or retain access to other files. On managed devices, the institute can turn student imports off; when imports are off, no Add PDF controls are shown and the app does not open a document picker.</p>
+  <p>If the institute enables student imports, Add PDF opens your device's system document picker so you can choose a PDF. The app receives access only to the file you select, validates it, and copies it into the app's private library. The app does not browse or retain access to other files.</p>
+  <p>On Android, you can also open or share a PDF from another app and choose VTS Reader. The app receives access only to that one file and copies it in the same way.</p>
+  <p>On managed devices, the institute can turn student imports off. When imports are off, no Add PDF controls are shown, the app does not open a document picker, and PDFs sent from other apps are refused.</p>
 
   <h2>5. Device backups</h2>
   <ul>
